@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "description": "Situational playbooks for supporting parents who live in another country",
+  "playbooks": [
+    { "id": "medical-emergency", "title": "Medical emergency back home", "file": "medical-emergency.md",
+      "triggers": ["emergency", "hospital", "collapsed", "chest pain", "stroke", "fall", "ambulance"] },
+    { "id": "everyday-health", "title": "Everyday health management", "file": "everyday-health.md",
+      "triggers": ["medication", "doctor", "diabetes", "blood pressure", "appointment", "memory"] },
+    { "id": "scams-and-fraud", "title": "Scams and fraud targeting parents", "file": "scams-and-fraud.md",
+      "triggers": ["scam", "fraud", "suspicious call", "OTP", "digital arrest", "money sent"] },
+    { "id": "loneliness-and-connection", "title": "Loneliness and staying connected", "file": "loneliness-and-connection.md",
+      "triggers": ["lonely", "withdrawn", "sad", "grief", "isolation", "depressed"] },
+    { "id": "money-and-remittances", "title": "Money, remittances, and financial safety", "file": "money-and-remittances.md",
+      "triggers": ["send money", "remittance", "bills", "pension", "bank", "insurance"] },
+    { "id": "tech-help", "title": "Remote tech support for parents", "file": "tech-help.md",
+      "triggers": ["phone not working", "video call", "password", "wifi", "app", "screen share"] },
+    { "id": "documents-and-legal", "title": "Documents, IDs, and legal readiness", "file": "documents-and-legal.md",
+      "triggers": ["will", "power of attorney", "passport", "property", "nominee", "documents"] },
+    { "id": "caregiving-team", "title": "Building the local caregiving team", "file": "caregiving-team.md",
+      "triggers": ["caregiver", "attendant", "helper", "assisted living", "siblings", "care"] }
+  ]
+}

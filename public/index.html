@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parents Helper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header class="brand">
+        <h1>Parents&nbsp;Helper</h1>
+        <p>Support your parents well, from anywhere in the world.</p>
+      </header>
+
+      <section class="panel">
+        <h2>Best time to call</h2>
+        <p class="hint">Find hours when you're both awake (8:00–21:30 local).</p>
+        <label>Your timezone
+          <select id="tz-you"></select>
+        </label>
+        <label>Parent's timezone
+          <select id="tz-parent"></select>
+        </label>
+        <div id="tz-result" class="tz-result"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Common situations</h2>
+        <div class="chips" id="chips">
+          <button data-prompt="It's a medical emergency — my parent needs help right now and I'm in another country. What do I do first?">🚨 Emergency now</button>
+          <button data-prompt="I think my parent is being targeted by a scam. How do I handle it without making them feel ashamed?">🛡️ Possible scam</button>
+          <button data-prompt="My parent seems lonely and withdrawn lately. Our calls are getting shorter. What can I do from far away?">💬 Loneliness</button>
+          <button data-prompt="Help me set up a reliable medication and health-tracking routine for my parent that doesn't depend on their memory.">💊 Medication routine</button>
+          <button data-prompt="What documents and legal arrangements should I get in order for my parents while things are still calm?">📄 Paperwork readiness</button>
+          <button data-prompt="My parent's phone 'isn't working' again and I can't see their screen. How do I fix things remotely — and prevent the next call?">📱 Tech trouble</button>
+          <button data-prompt="My parent needs more help day-to-day than calls can provide. How do I build a local care setup from abroad?">🤝 Local care team</button>
+          <button data-prompt="What's the smartest way to send money home regularly, and how do I organize my parent's bills and finances remotely?">💸 Money & bills</button>
+        </div>
+      </section>
+
+      <footer class="disclaimer">
+        General information only — not medical, legal, or financial advice.
+        In an emergency, always contact local emergency services first.
+      </footer>
+    </aside>
+
+    <main class="chat">
+      <div id="messages" class="messages">
+        <div class="msg assistant">
+          <div class="bubble">
+            Hi! I help people support parents who live far away — emergencies, health routines,
+            scams, loneliness, money, paperwork, tech trouble. Tell me a bit about your situation,
+            or pick a common one on the left.
+          </div>
+        </div>
+      </div>
+      <form id="composer" class="composer">
+        <textarea id="input" rows="1" placeholder="Describe what's going on… (Enter to send, Shift+Enter for a new line)"></textarea>
+        <button id="send" type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
